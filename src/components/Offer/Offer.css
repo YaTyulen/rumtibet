@@ -1,0 +1,129 @@
+.offer {
+    background-color: var(--secondary-background-color);
+}
+
+.offer__content {
+    display: flex;
+    gap: 90px; 
+    align-items: center;
+    margin: 80px 0 100px;  
+}
+
+.offer h3 {
+    margin: 0;
+    margin-bottom: 40px;
+}
+
+.offer__text {
+    margin-bottom: 40px;
+    font-size: 18px;
+    line-height: 150%;
+}
+
+.offer__list {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.offer__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.offer__item:nth-child(1) img {
+    background-color: #E5EEEB;
+}
+.offer__item:nth-child(2) img {
+    background-color: #E3E6EE;
+}
+.offer__item:nth-child(3) img {
+    background-color: #F3F1E1;
+}
+
+.offer__item-image {
+    width: 36px;
+    height: 36px;
+    padding: 7px;
+    border-radius: 4px;
+}
+
+.offer__item-header {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-bottom: 4px;
+}
+
+.offer__item-text {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.offer__media {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.offer__foto {
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+}
+
+.offer__foto:nth-child(1),
+.offer__foto:nth-child(4) {
+    border-radius: 0 50px 0 50px;
+}
+
+.offer__foto:nth-child(2),
+.offer__foto:nth-child(3) {
+    border-radius: 50px 0 50px 0;
+}
+
+.offer__foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 1179px) {
+    .offer__media {
+        display: none;
+    }
+    
+}
+
+@media (max-width: 719px) {
+    .offer__content {
+        margin: 50px 0;  
+    }
+
+    .offer h3 {
+        margin-bottom: 32px;
+    }
+
+    .offer__text {
+        margin-bottom: 32px;
+        font-size: 16px;
+    }
+
+    .offer__list {
+        gap: 32px;
+        margin-bottom: 32px;
+    }
+
+    .offer__item {
+        align-items: flex-start;
+    }
+
+    .button-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+}

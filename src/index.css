@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@font-face {
+  font-family: 'NEXT ART';
+  src: url('./assets/font/NEXT ART_Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NEXT ART';
+  src: url('./assets/font/NEXT ART_Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NEXT ART';
+  src: url('./assets/font/NEXT ART_SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NEXT ART';
+  src: url('./assets/font/NEXT ART_Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NEXT ART';
+  src: url('./assets/font/NEXT ART_Heavy.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --primary-color-button: #1A3E3E;
+  --secondary-color-button: #FDFDFD;
+  --primary-text-color: #FDFDFD;
+  --secondary-text-color: #1A3E3E;
+  --primary-border-color: #E1E3E4;
+  --secondary-border-color: #1A3E3E;
+  --baige-color: #F2BE22;
+  --primary-background-color: #FDFDFD;
+  --secondary-background-color: #F3F5F4;
+  --topbar-background-color: #1A3E3E;
+  --primary-footer-color: #1A3E3E;
+  --secondary-footer-color: #18121E;
+  font-family: 'Nunito Sans', Arial, sans-serif;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(100%);
+}
+
+html, body {
+  margin: 0;
+}
+
+body {
+  font-family: 'Nunito Sans', Arial, sans-serif;
+}
+
+h3 {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 120%;
+}
+
+#root {
+  width: 100%;
+}
+
+.list-reset {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.baige {
+  color: var(--baige-color);
+  font-size: 24px
+}
+
+
+@media (max-width: 719px){
+  .baige {
+    font-size: 16px
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+}

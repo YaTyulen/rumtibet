@@ -1,0 +1,18 @@
+.wrapper {
+  width: 1180px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+@media (max-width: 1179px){
+  .wrapper {
+    width: 680px;
+  }
+}
+
+@media (max-width: 719px){
+  .wrapper {
+    width: 358px;
+  }
+}

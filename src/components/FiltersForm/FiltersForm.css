@@ -1,0 +1,42 @@
+.filters-form {
+    background-color: #ffffff2f;
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+}
+
+.filters-form__content {
+    display: flex;
+    gap: 24px;
+    padding: 40px 42px;
+}
+
+@media (max-width: 719px) {
+    .filters-form {
+        backdrop-filter: none;
+        background-color: transparent;
+    }
+
+    .filters-form__content {
+        padding: 0;
+    }
+
+    .filters-form__content .select-input,
+    .filters-form__content .data-input {
+        display: none;
+    }
+}
+
+
+@media (max-width: 1179px) {
+    .filters-form__content {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .filters-form__content .button {
+        grid-column-start: 1;
+        grid-column-end: 4;
+    }
+}
